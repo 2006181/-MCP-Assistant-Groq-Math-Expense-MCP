@@ -124,6 +124,12 @@ The application will open in your browser.
 
 *Expense examples depend on the tools exposed by your connected Expense MCP server.*
 
+## 📸 MCP Assistant Preview
+
+<p align="center">
+  <img src="Screenshot%202026-11-30%20225759.png" width="100%" alt="MCP Assistant Screenshot">
+</p>
+
 ## 🧠 How It Works
 
 ```mermaid
